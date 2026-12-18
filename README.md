@@ -15,7 +15,7 @@ I'm a software architect who also builds the back-end of the solutions I design.
 #### 🛠️ Stack
 
 <!-- Ícones disponíveis em https://skillicons.dev -->
-<img alt="TypeScript, Node.js, NestJS, Python, Flask, FastAPI, Prisma, Java, Docker, Kubernetes, GitHub Actions, Redis, RabbitMQ, Jest, Linux, Git" src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,py,flask,fastapi,prisma,java,docker,kubernetes,githubactions,redis,rabbitmq,jest,linux,git">
+<img alt="TypeScript, Node.js, NestJS, Python, Flask, FastAPI, Prisma, Java, Docker, Kubernetes, GitHub Actions, Redis, RabbitMQ, Jest, Linux, Git" src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,py,flask,fastapi,prisma,java,docker,kubernetes,githubactions,redis,rabbitmq,jest,linux,git&perline=8">
 
 **Integrações:** SAP S/4HANA (OData) · Coupa API · SQL Server · OAuth2 / JWT · Docker Swarm
 
