@@ -47,4 +47,4 @@ I'm a software architect who also builds the back-end of the solutions I design.
 
 #### 📫 Contato
 
-<a href="https://www.linkedin.com/in/igor-frutuoso-572542200/"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/igor-frutuoso/"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
