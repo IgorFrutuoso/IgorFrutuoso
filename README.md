@@ -1,12 +1,12 @@
 ### Seja bem-vindo 👋
 
-Atuo como arquiteto de software, com foco em integração de sistemas: projeto e construo APIs e serviços em **Node.js, TypeScript e NestJS** que conectam ERPs. Também uso IA no desenvolvimento e na automação de processos. Gosto de entender o problema a fundo e entregar soluções que funcionem bem em produção, com testes, CI/CD e deploy em containers.
+Sou arquiteto de software e também desenvolvo o back-end das soluções. Projeto e construo integrações entre ERPs (SAP S/4HANA, Coupa) e sistemas internos usando **Node.js, TypeScript/NestJS e Python**, além de soluções com IA: LLMs, RAG e bancos vetoriais. Gosto de entender o problema a fundo e acompanhar a solução da arquitetura ao deploy em produção, com testes, CI/CD e containers, usando IA tanto nas soluções quanto no meu próprio fluxo de desenvolvimento.
 
 <details>
 <summary>🇺🇸 English</summary>
 <br>
 
-I work as a software architect, focused on systems integration: I design and build APIs and services in **Node.js, TypeScript, and NestJS** that connect ERPs. I also use AI in software development and process automation. I enjoy getting to the root of a problem and delivering solutions that run reliably in production, backed by tests, CI/CD, and container-based deployments.
+I'm a software architect who also builds the back-end of the solutions I design. I design and build integrations between ERPs (SAP S/4HANA, Coupa) and internal systems using **Node.js, TypeScript/NestJS, and Python**, along with AI solutions: LLMs, RAG, and vector databases. I enjoy getting to the root of a problem and taking a solution from architecture to production deployment, with tests, CI/CD, and containers, using AI both in the solutions themselves and in my own development workflow.
 
 </details>
 
@@ -15,9 +15,11 @@ I work as a software architect, focused on systems integration: I design and bui
 #### 🛠️ Stack
 
 <!-- Ícones disponíveis em https://skillicons.dev -->
-<img alt="TypeScript, Node.js, NestJS, Prisma, Python, Java, Docker, GitHub Actions, Jest, Git" src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,prisma,py,java,docker,githubactions,jest,git">
+<img alt="TypeScript, Node.js, NestJS, Python, Flask, FastAPI, Prisma, Java, Docker, Kubernetes, GitHub Actions, Redis, RabbitMQ, Jest, Linux, Git" src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,py,flask,fastapi,prisma,java,docker,kubernetes,githubactions,redis,rabbitmq,jest,linux,git">
 
-**Também:** SQL Server · SAP S/4HANA (OData) · Coupa API · Docker Swarm · OAuth2 / JWT
+**Integrações:** SAP S/4HANA (OData) · Coupa API · SQL Server · OAuth2 / JWT · Docker Swarm
+
+**IA e automação:** Langflow · ChromaDB (RAG) · CrewAI · GPT · Gemini · Claude API · n8n · Claude Code · GitHub Copilot · Microsoft Copilot
 
 <br clear="right">
 
